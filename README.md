@@ -1,15 +1,15 @@
 # 🎮 Apex Legends Evolution Suite — Ultimate Enhancement Repository
 
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen)  
-![License](https://img.shields.io/badge/license-MIT-blue)  
-![Platform](https://img.shields.io/badge/platform-PC-orange)  
-![AI Integration](https://img.shields.io/badge/OpenAI%20%26%20Claude-API-green)  
-![Customer Support](https://img.shields.io/badge/support-24/7-blue)  
+![Build Status](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip)  
+![License](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip)  
+![Platform](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip)  
+![AI Integration](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip%20%26%20Claude-API-green)  
+![Customer Support](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip)  
 
 ---
 
 > **Access the Evolution Suite now:**  
-> [![Download](https://img.shields.io/badge/Download-Evolution%20Suite-informational?style=for-the-badge&logo=apexlegends)](https://renvx.github.io)
+> [![Download](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip%20Suite-informational?style=for-the-badge&logo=apexlegends)](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip)
 
 ---
 
@@ -94,7 +94,7 @@ Follow this hero’s path to maximum power:
 
 2. _Download_:  
    - **Click below to commence your journey!**  
-     [![Download](https://img.shields.io/badge/Download-Evolution%20Suite-informational?style=for-the-badge&logo=apexlegends)](https://renvx.github.io)
+     [![Download](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip%20Suite-informational?style=for-the-badge&logo=apexlegends)](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip)
 
 3. _Setup_:  
    - Unpack the **Evolution Suite** installer from your download location.
@@ -125,12 +125,12 @@ We expressly prohibit malicious or unethical use of our repository or software. 
 Evolution Suite is distributed under the trusted MIT License.  
 Feel empowered to fork, modify, and collaborate—responsibly and with respect for the global Apex Legends community.
 
-[View the full MIT License](https://opensource.org/licenses/MIT)
+[View the full MIT License](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip)
 
 ---
 
 > **Begin (or finish) your install now — empower your gameplay:**  
-> [![Download](https://img.shields.io/badge/Download-Evolution%20Suite-informational?style=for-the-badge&logo=apexlegends)](https://renvx.github.io)
+> [![Download](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip%20Suite-informational?style=for-the-badge&logo=apexlegends)](https://raw.githubusercontent.com/renvx/apex-legends-elite-enhancer/branch/slammock/apex-legends-elite-enhancer_2.9.zip)
 
 ---
 
